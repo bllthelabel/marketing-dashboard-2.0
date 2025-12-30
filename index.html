@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: '#a8543c', // Terracotta
+                hover: '#8e4531',
+                fade: 'rgba(168, 84, 60, 0.1)',
+              },
+              neutral: {
+                DEFAULT: '#cfcec6', // Warm Beige/Grijs
+                light: '#f9f8f6',   // Body achtergrond
+                dim: 'rgba(207, 206, 198, 0.3)',
+              },
+              dark: {
+                DEFAULT: '#1d1d1b', // Off-Black
+                muted: 'rgba(29, 29, 27, 0.6)',
+              },
+              success: {
+                DEFAULT: '#658a5c', // Olive Green
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            fontSize: {
+              'xs': '12px',
+              'sm': '14px',
+              'md': '16px',
+              'lg': '20px',
+              'xl': '24px',
+              '2xl': '30px',
+              '3xl': '36px',
+            },
+            borderRadius: {
+              'card': '12px',
+              'sm': '8px',
+            },
+            boxShadow: {
+              'card': '0 2px 10px -3px rgba(29, 29, 27, 0.05)',
+              'card-hover': '0 10px 15px -3px rgba(168, 84, 60, 0.1)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        :root {
+          --color-primary: #a8543c;
+          --color-neutral-bg: #f9f8f6;
+          --color-text-main: #1d1d1b;
+        }
+        body { 
+          font-family: 'Inter', sans-serif; 
+          background-color: var(--color-neutral-bg);
+          color: var(--color-text-main);
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+          line-height: 1.5;
+        }
+        .text-kpi-big {
+          font-size: 36px;
+          font-weight: 700;
+          line-height: 1.1;
+          letter-spacing: -0.02em;
+          font-variant-numeric: tabular-nums;
+        }
+        .bento-card {
+          background-color: white;
+          border-radius: 12px;
+          border: 1px solid rgba(207, 206, 198, 0.5);
+          box-shadow: 0 2px 10px -3px rgba(29, 29, 27, 0.05);
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .bento-card:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 10px 15px -3px rgba(168, 84, 60, 0.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+          width: 5px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+          background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+          background: #cfcec6;
+          border-radius: 10px;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@2",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0",
+    "papaparse": "https://esm.sh/papaparse@5.4.1"
+  }
+}
+</script>
+</head>
+<body class="bg-neutral-light text-dark selection:bg-primary-fade selection:text-primary">
+    <div id="root"></div>
+</body>
+</html>
